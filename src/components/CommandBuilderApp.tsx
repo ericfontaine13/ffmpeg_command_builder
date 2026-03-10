@@ -53,27 +53,27 @@ export default function CommandBuilderApp() {
     <div className="min-h-screen bg-black">
       <Navbar />
 
-      <main className="max-w-5xl mx-auto px-6 py-12 space-y-10">
+      <main className="max-w-[960px] mx-auto px-6 py-12 space-y-10">
 
         {/* ── Hero ── */}
         <section>
-          <div className="text-[10px] uppercase tracking-widest text-[#888] mb-3">
-            No docs needed
-          </div>
-          <h1 className="text-3xl sm:text-4xl font-bold mb-3 leading-tight">
+          <h1 className="text-3xl font-bold tracking-tight mb-2">
             Build FFmpeg commands{" "}
             <span className="text-[#00D692]">visually.</span>
           </h1>
-          <p className="text-sm text-[#888] max-w-lg leading-relaxed">
-            Pick an operation, tweak the settings, and get the exact command, ready to paste in your terminal.
-          </p>
+          <h2 className="text-base font-normal" style={{ color: "#999999" }}>
+            Enjoy a{" "}
+            <span style={{ color: "#00D692" }}>COOL</span>{" "}
+            tool to write FFmpeg command lines quickly and easily.
+            <br />Pick an operation, tweak the settings, and get the exact command, ready to paste in your terminal.
+          </h2>
         </section>
 
         {/* ── Step 1: Pick preset ── */}
         <section>
           <div className="flex items-center gap-3 mb-4">
             <span className="w-5 h-5 rounded-full border border-[#00D692] text-[#00D692] text-[10px] flex items-center justify-center font-bold flex-shrink-0">1</span>
-            <span className="text-[10px] uppercase tracking-widest text-[#888]">Choose an operation</span>
+            <span className="text-[10px] uppercase tracking-widest text-[#999999]">Choose an operation</span>
           </div>
           <PresetGrid selectedId={selectedPreset?.id ?? null} onSelect={handleSelectPreset} />
         </section>
@@ -83,7 +83,7 @@ export default function CommandBuilderApp() {
           <section id="options-panel">
             <div className="flex items-center gap-3 mb-4">
               <span className="w-5 h-5 rounded-full border border-[#00D692] text-[#00D692] text-[10px] flex items-center justify-center font-bold flex-shrink-0">2</span>
-              <span className="text-[10px] uppercase tracking-widest text-[#888]">Configure options</span>
+              <span className="text-[10px] uppercase tracking-widest text-[#999999]">Configure options</span>
             </div>
             <OptionsPanel
               preset={selectedPreset}
@@ -102,7 +102,7 @@ export default function CommandBuilderApp() {
           <section>
             <div className="flex items-center gap-3 mb-4">
               <span className="w-5 h-5 rounded-full border border-[#00D692] text-[#00D692] text-[10px] flex items-center justify-center font-bold flex-shrink-0">3</span>
-              <span className="text-[10px] uppercase tracking-widest text-[#888]">Your command</span>
+              <span className="text-[10px] uppercase tracking-widest text-[#999999]">Your command</span>
             </div>
             <CommandOutput command={command} />
           </section>
@@ -115,7 +115,7 @@ export default function CommandBuilderApp() {
         className="mt-20 py-8 text-center text-xs"
         style={{ borderTop: "1px solid #333333", color: "#999999" }}
       >
-        ffmpeg.builder · Made with ❤️ by the team behind{" "}
+        ffmpeg.COOL · Made with ❤️ by the team behind{" "}
         <a
           href="https://chunkify.dev"
           target="_blank"

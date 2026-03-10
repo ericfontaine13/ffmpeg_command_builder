@@ -15,7 +15,7 @@ function SelectControl({ opt, value, onChange }: { opt: SelectOpt; value: string
           className={`px-3 py-1.5 text-xs rounded-full border transition-all duration-100 ${
             value === c.value
               ? "border-[#00D692] bg-[#00D692]/10 text-[#00D692]"
-              : "border-[#2a2a2a] text-[#999] hover:border-[#555] hover:text-white"
+              : "border-[#333333] text-[#999] hover:border-[#555] hover:text-white"
           }`}
         >
           {c.label}
@@ -76,7 +76,7 @@ function TimestampControl({ opt, value, onChange }: { opt: TimestampOpt; value: 
       value={value}
       onChange={(e) => onChange(e.target.value)}
       placeholder="00:00:00"
-      className="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-3 py-2 text-sm text-white placeholder-[#555] focus:outline-none focus:border-[#00D692] transition-colors"
+      className="w-full bg-[#1a1a1a] border border-[#333333] rounded px-3 py-2 text-sm text-white placeholder-[#555] focus:outline-none focus:border-[#00D692] transition-colors"
     />
   );
 }
@@ -107,35 +107,34 @@ export default function OptionsPanel({ preset, values, inputFile, outputFile, on
   );
 
   return (
-    <div className="border border-[#2a2a2a] rounded-lg bg-[#0d0d0d] p-6">
+    <div className="border border-[#333333] rounded-lg bg-[#0d0d0d] p-6">
 
       {/* Header */}
       <div className="flex items-center gap-3 mb-6">
-        <span className="text-2xl">{preset.emoji}</span>
         <div>
           <div className="text-sm font-bold text-white">{preset.label}</div>
-          <div className="text-xs text-[#888]">{preset.tagline}</div>
+          <div className="text-xs text-[#999999]">{preset.tagline}</div>
         </div>
       </div>
 
       {/* File inputs */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 pb-6 border-b border-[#1e1e1e]">
+      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 pb-6 border-b border-[#333333]">
         <div>
-          <label className="block text-[10px] uppercase tracking-widest text-[#888] mb-2">Input file</label>
+          <label className="block text-[10px] uppercase tracking-widest text-[#999999] mb-2">Input file</label>
           <input
             type="text"
             value={inputFile}
             onChange={(e) => onInputChange(e.target.value)}
-            className="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-3 py-2 text-sm text-[#facc15] placeholder-[#444] focus:outline-none focus:border-[#555] transition-colors"
+            className="w-full bg-[#1a1a1a] border border-[#333333] rounded px-3 py-2 text-sm text-[#facc15] placeholder-[#444] focus:outline-none focus:border-[#555] transition-colors"
           />
         </div>
         <div>
-          <label className="block text-[10px] uppercase tracking-widest text-[#888] mb-2">Output file</label>
+          <label className="block text-[10px] uppercase tracking-widest text-[#999999] mb-2">Output file</label>
           <input
             type="text"
             value={outputFile}
             onChange={(e) => onOutputChange(e.target.value)}
-            className="w-full bg-[#1a1a1a] border border-[#2a2a2a] rounded px-3 py-2 text-sm text-[#34d399] placeholder-[#444] focus:outline-none focus:border-[#555] transition-colors"
+            className="w-full bg-[#1a1a1a] border border-[#333333] rounded px-3 py-2 text-sm text-[#34d399] placeholder-[#444] focus:outline-none focus:border-[#555] transition-colors"
           />
         </div>
       </div>
@@ -145,7 +144,7 @@ export default function OptionsPanel({ preset, values, inputFile, outputFile, on
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
           {visibleOpts.map((opt) => (
             <div key={opt.id}>
-              <label className="block text-[10px] uppercase tracking-widest text-[#888] mb-1">{opt.label}</label>
+              <label className="block text-[10px] uppercase tracking-widest text-[#999999] mb-1">{opt.label}</label>
               {opt.hint && <p className="text-[10px] text-[#777] mb-2 leading-relaxed">{opt.hint}</p>}
               <AnyControl opt={opt} value={values[opt.id] ?? opt.default} onChange={(v) => onValueChange(opt.id, v)} />
             </div>

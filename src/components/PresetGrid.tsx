@@ -28,15 +28,14 @@ export default function PresetGrid({ selectedId, onSelect }: Props) {
               text-left p-4 rounded-lg border transition-all duration-150 cursor-pointer
               ${isSelected
                 ? "border-[#00D692] bg-[#00D692]/8 shadow-[0_0_20px_rgba(0,214,146,0.08)]"
-                : "border-[#2a2a2a] bg-[#111] hover:border-[#444] hover:bg-[#161616]"
+                : "border-[#333333] bg-[#111] hover:border-[#444] hover:bg-[#161616]"
               }
             `}
           >
-            <div className="text-2xl mb-2">{preset.emoji}</div>
             <div className={`text-xs font-bold tracking-wider mb-1 ${isSelected ? "text-[#00D692]" : "text-white"}`}>
               {preset.label}
             </div>
-            <div className="text-[10px] text-[#888] leading-relaxed">{preset.tagline}</div>
+            <div className="text-[10px] text-[#999999] leading-relaxed">{preset.tagline}</div>
             <div className={`text-[9px] uppercase tracking-widest mt-2 ${CATEGORY_COLORS[preset.category]}`}>
               {preset.category}
             </div>

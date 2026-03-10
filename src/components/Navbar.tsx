@@ -1,17 +1,26 @@
 export default function Navbar() {
   return (
-    <nav className="border-b border-[#2a2a2a] px-6 py-4">
-      <div className="max-w-5xl mx-auto flex items-center justify-between">
-        <div className="flex items-center gap-1 text-sm font-bold tracking-widest">
-          <span className="text-white">⚡ FFMPEG</span>
-          <span className="text-[#00D692]">.BUILDER</span>
-        </div>
-        <div className="flex items-center gap-6 text-xs text-[#888] tracking-wider">
-          <a href="https://metadata.cool" target="_blank" rel="noopener noreferrer"
-            className="hover:text-white transition-colors">METADATA.COOL</a>
-          <a href="https://chunkify.dev" target="_blank" rel="noopener noreferrer"
-            className="hover:text-white transition-colors">CHUNKIFY.DEV</a>
-        </div>
+    <nav
+      style={{ borderBottom: "1px solid #333333" }}
+      className="w-full py-4"
+    >
+      <div className="max-w-[960px] mx-auto px-6 flex items-center justify-between">
+        {/* Logo */}
+        <a
+          href="/"
+          className="flex items-center gap-3"
+          style={{ textDecoration: "none" }}
+        >
+          <div className="w-5 h-5 grid grid-cols-2 gap-0.5" aria-hidden="true">
+            <div className="bg-[#00D692] rounded-sm" />
+            <div className="bg-[#00D692] rounded-sm opacity-60" />
+            <div className="bg-[#00D692] rounded-sm opacity-60" />
+            <div className="bg-[#00D692] rounded-sm" />
+          </div>
+          <span className="text-white text-sm font-bold tracking-widest uppercase">
+            FFMPEG<span style={{ color: "#00D692" }}>.COOL</span>
+          </span>
+        </a>
       </div>
     </nav>
   );

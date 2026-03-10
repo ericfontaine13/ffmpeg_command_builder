@@ -5,7 +5,7 @@ import "./globals.css";
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "FFmpeg Builder — Build FFmpeg Commands Visually",
+  title: "FFmpeg.cool — Build FFmpeg Commands Visually",
   description: "Build FFmpeg commands visually without reading docs. Convert, compress, trim, resize, extract and more.",
 };
 

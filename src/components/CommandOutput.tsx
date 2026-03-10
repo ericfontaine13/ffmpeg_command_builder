@@ -27,12 +27,12 @@ export default function CommandOutput({ command }: Props) {
   };
 
   return (
-    <div className="border border-[#2a2a2a] rounded-lg bg-[#0a0a0a] overflow-hidden">
+    <div className="border border-[#333333] rounded-lg bg-[#0a0a0a] overflow-hidden">
 
       {/* Header */}
-      <div className="flex items-center justify-between px-5 py-3 border-b border-[#1e1e1e]">
+      <div className="flex items-center justify-between px-5 py-3 border-b border-[#333333]">
         <div className="flex items-center gap-4">
-          <span className="text-[10px] uppercase tracking-widest text-[#888]">Generated Command</span>
+          <span className="text-[10px] uppercase tracking-widest text-[#999999]">Generated Command</span>
           {/* Legend */}
           <div className="hidden sm:flex items-center gap-3 text-[9px] tracking-wider">
             <span className="text-[#60a5fa]">● flags</span>
@@ -44,7 +44,7 @@ export default function CommandOutput({ command }: Props) {
         <div className="flex items-center gap-2">
           <button
             onClick={() => setShowExplain(!showExplain)}
-            className="text-[10px] uppercase tracking-wider text-[#888] hover:text-white transition-colors px-2 py-1 border border-[#2a2a2a] rounded"
+            className="text-[10px] uppercase tracking-wider text-[#999999] hover:text-white transition-colors px-2 py-1 border border-[#333333] rounded"
           >
             {showExplain ? "Hide" : "Explain"}
           </button>
@@ -53,7 +53,7 @@ export default function CommandOutput({ command }: Props) {
             className={`text-[10px] uppercase tracking-wider px-3 py-1 rounded border transition-all duration-150 ${
               copied
                 ? "border-[#00D692] text-[#00D692] bg-[#00D692]/10"
-                : "border-[#2a2a2a] text-[#888] hover:border-[#444] hover:text-white"
+                : "border-[#333333] text-[#999999] hover:border-[#444] hover:text-white"
             }`}
           >
             {copied ? "✓ Copied!" : "Copy"}
@@ -78,8 +78,8 @@ export default function CommandOutput({ command }: Props) {
 
       {/* Explanations */}
       {showExplain && command.explanations.length > 0 && (
-        <div className="border-t border-[#1e1e1e] px-5 py-4">
-          <div className="text-[10px] uppercase tracking-widest text-[#888] mb-3">What each flag does</div>
+        <div className="border-t border-[#333333] px-5 py-4">
+          <div className="text-[10px] uppercase tracking-widest text-[#999999] mb-3">What each flag does</div>
           <div className="space-y-2">
             {command.explanations.map((e, i) => (
               <div key={i} className="grid grid-cols-[auto_1fr] gap-4 items-start">
